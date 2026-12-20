@@ -80,7 +80,7 @@ plasma 6.7+
 (highly experimental, qt 6.11.2)
 > sudo wget https://github.com/slynobody/SteamOS-wallpaper-engine-kde-plugin/releases/download/0.98a/WallpaperEngine_kde6-1_1m-1-x86_64.pkg.tar.zst
 > 
-> sudo pacman -U ./WallpaperEngine_kde6-1_1m-1-x86_64.pkg.tar.zst--overwrite '*'
+> sudo pacman -U ./WallpaperEngine_kde6-1_1m-1-x86_64.pkg.tar.zst --overwrite '*'
 
 plasma 6.6+
 (experimental)
