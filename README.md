@@ -43,7 +43,7 @@ SteamOS 3.8.x (stable)
 </details> 
 
 # apt  (Debian / Ubuntu)
-Plasma 6.7
+Plasma 6.8 
 
 (highly experimental, qt 6.11.2)
 > wget https://github.com/slynobody/SteamOS-wallpaper-engine-kde-plugin/releases/download/0.98d/int_wallpaper_engine_qt6-1-1_98d_amd64.deb
